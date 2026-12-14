@@ -63,7 +63,3 @@ lib/
 | Home (Islamabad) | Search Result | Hourly + 7-Day |
 |---|---|---|
 | <img src="screenshots/home.png" width="220"> | <img src="screenshots/search.png" width="220"> | <img src="screenshots/forecast.png" width="220"> |
-
-| Recent Searches | Error Handling |
-|---|---|
-| <img src="screenshots/recent.png" width="220"> | <img src="screenshots/error.png" width="220"> |
