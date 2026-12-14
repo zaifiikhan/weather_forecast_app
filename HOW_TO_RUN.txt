@@ -1,0 +1,35 @@
+WEATHER FORECAST APP - WEEK 2 - HOW TO RUN
+==========================================
+
+STEP 1: Create a NEW Flutter project (same as Week 1)
+  cd /d D:\
+  flutter create weather_forecast_app
+
+STEP 2: Copy this ZIP's contents INTO D:\weather_forecast_app
+  (lib, pubspec.yaml, README.md, screenshots, etc.)
+  When Windows asks, choose "Replace the files in the destination".
+
+STEP 3: Add INTERNET permission (VERY IMPORTANT for release APK)
+  Open: D:\weather_forecast_app\android\app\src\main\AndroidManifest.xml
+  Add this line just ABOVE the <application ...> line:
+
+  <uses-permission android:name="android.permission.INTERNET"/>
+
+STEP 4: Get packages and run on your phone
+  cd /d D:\weather_forecast_app
+  flutter pub get
+  flutter run
+  (Phone connected with USB debugging ON. Phone must have internet.)
+
+  The app opens with Islamabad weather. Try searching: Lahore, Karachi,
+  Kohat, London... and also try a wrong city name like "xyzabc" to see
+  the error handling. Recent searches appear as chips under the search bar.
+
+STEP 5: Build the release APK (after testing)
+  flutter build apk --release
+  APK location: build\app\outputs\flutter-apk\app-release.apk
+
+NOTES
+- API: Open-Meteo (free, NO API key needed). Nothing to sign up for.
+- If weather does not load, first check phone internet, then the
+  INTERNET permission line in Step 3.
